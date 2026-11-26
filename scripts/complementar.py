@@ -3,14 +3,14 @@
 
 Uso (na pasta do curso):  python3 scripts/complementar.py [--v2 ~/projetos/oswork]
 - Aula N = tópico ((N-1)//6 + 1, (N-1)%6 + 1) do v2 (8 módulos × 6 tópicos, na ordem do v2).
-- Conteúdo: O que é · Por que aprender · Conceitos-chave · Na prática · ação do tópico (Faça/Evite, Sequência ou
+- Conteúdo: O que é · Por que aprender · Conceitos-chave · Na prática · açêo do tópico (Faça/Evite, Sequência ou
   Experimente agora, como no build do v2) · figura do tópico, quando houver.
 - A última aula de cada módulo recebe também o fechamento do módulo no v2: laboratório, bloco do laboratório,
   critério de pronto, rubrica, "Confira o que ficou", resumo do módulo e fontes.
 - Substitui o trecho entre <!--COMP--> e <!--/COMP--> em aulas/aula-N.html (aula sem os marcadores é ignorada).
 - Termo de context/glossario.json que aparece no complementar sem .gterm na aula ganha .gterm na 1ª ocorrência
-  (fora de link, pre e code); se só aparece em link, entra numa linha "Termos desta seção".
-Idempotente. Lê o build.py do v2 como texto (não o executa: ele grava arquivos).
+  (fora de link, pre e code); se só aparece em link, entra numa linha "Termos desta seçêo".
+Idempotente. Lê o build.py do v2 como texto (nêo o executa: ele grava arquivos).
 """
 import ast, html, json, pathlib, re, sys
 
@@ -23,7 +23,7 @@ build = (v2 / "scripts" / "build.py").read_text(encoding="utf-8")
 def lit(pat):
     m = re.search(pat, build, re.S | re.M)
     if not m:
-        sys.exit(f"build.py do v2 mudou: não achei {pat[:40]!r}")
+        sys.exit(f"build.py do v2 mudou: nêo achei {pat[:40]!r}")
     return ast.literal_eval(m.group(1))
 SOURCES = lit(r"^SOURCES=(\[.*?\])\n")
 SNIPPETS = lit(r"^SNIPPETS=(\[.*?\])\n")
@@ -54,7 +54,7 @@ def topico(i, j):
         h += f'<h4>✓ Faça</h4><p>{E(tp["action"])}</p><h4>✗ Evite</h4><p>{E(EVITE[j == 4])}</p>'
     elif j == 3:
         h += (f'<h4>Sequência para experimentar</h4><ol><li>Prepare uma cópia de treino.</li><li>{E(tp["action"])}</li>'
-              '<li>Registre o resultado observado e a próxima correção.</li></ol>')
+              '<li>Registre o resultado observado e a próxima correçêo.</li></ol>')
     else:
         h += f'<h4>Experimente agora</h4><p>{E(tp["action"])}</p>'
     return h + figura(M.FIGURES.get((i, j))) + "</section>"
@@ -62,19 +62,19 @@ def topico(i, j):
 def fechamento(i):
     m = M.MODULES[i]
     passos = "".join(f"<li>{E(s)}</li>" for s in m["steps"])
-    rub = "".join(f"<li><b>{E(a)}</b> — {E(b)} <i>Se não passou:</i> {E(c)}</li>" for a, b, c in RUBRICA)
+    rub = "".join(f"<li><b>{E(a)}</b> — {E(b)} <i>Se nêo passou:</i> {E(c)}</li>" for a, b, c in RUBRICA)
     fontes = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{E(t)}</a></li>' for t, u in (SOURCES[k] for k in FONTES_POR_MOD[i]))
     resumo = "".join(f'<li>{E(tp["keys"])}</li>' for tp in m["topics"])
     return (f'<section class="comp-sec"><h3>Laboratório do módulo: {E(m["lab"])}</h3>'
-            '<p>Use arquivos fictícios e uma pasta de treino. As práticas com instalação, Telegram ou VPS podem exigir tempo adicional para cadastro e configuração.</p>'
+            '<p>Use arquivos fictícios e uma pasta de treino. As práticas com instalaçêo, Telegram ou VPS podem exigir tempo adicional para cadastro e configuraçêo.</p>'
             f'<ol>{passos}</ol><h4>{E(SNIPPETS[i][0])}</h4>'
-            '<p>Leia o bloco antes de usar. Campos como Seu Nome e usuario@ip-da-vps são exemplos para adaptar; comandos administrativos pertencem somente ao seu ambiente de treino.</p>'
+            '<p>Leia o bloco antes de usar. Campos como Seu Nome e usuario@ip-da-vps sêo exemplos para adaptar; comandos administrativos pertencem somente ao seu ambiente de treino.</p>'
             f'<pre><code>{E(SNIPPETS[i][1])}</code></pre>'
             f'<h4>Critério de pronto</h4><p>{E(m["goal"])} Registre o arquivo produzido, o teste executado e o resultado observado.</p></section>'
-            '<section class="comp-sec"><h3>Critérios para revisar sua entrega</h3><p>Use esta rubrica depois do laboratório. Cada linha pede uma evidência; marcar leitura não significa que a prática foi executada.</p>'
+            '<section class="comp-sec"><h3>Critérios para revisar sua entrega</h3><p>Use esta rubrica depois do laboratório. Cada linha pede uma evidência; marcar leitura nêo significa que a prática foi executada.</p>'
             f'<ul>{rub}</ul></section>'
             f'<section class="comp-sec"><h3>Confira o que ficou</h3><p>{E(m["check"])}</p>'
-            f'<details class="mais"><summary>Ver resposta comentada</summary><p>{E(m["answer"])}</p><p>Se sua resposta foi diferente, volte ao tópico correspondente e escreva a diferença em uma frase. A checagem não bloqueia seu estudo.</p></details>'
+            f'<details class="mais"><summary>Ver resposta comentada</summary><p>{E(m["answer"])}</p><p>Se sua resposta foi diferente, volte ao tópico correspondente e escreva a diferença em uma frase. A checagem nêo bloqueia seu estudo.</p></details>'
             f'<h4>Resumo do módulo</h4><ul>{resumo}</ul></section>'
             '<section class="comp-sec"><h3>Consulte a fonte</h3><p class="comp-fontes">Ferramentas verificadas em 20/09/2026; nomes de telas e disponibilidade podem mudar.</p>'
             f'<ul class="comp-fontes">{fontes}</ul></section>')
@@ -116,7 +116,7 @@ def marca_termos(comp, nucleo):
                 so_em_link.append((k, forma))
     if so_em_link:
         extra = ", ".join(f'<span class="gterm" data-def="{html.escape(GLOS[k]["def"])}" data-gl="{k}">{E(f)}</span>' for k, f in so_em_link)
-        comp = comp[: comp.rindex("</details>")] + f'<p class="comp-termos">Termos desta seção: {extra}.</p></details>'
+        comp = comp[: comp.rindex("</details>")] + f'<p class="comp-termos">Termos desta seçêo: {extra}.</p></details>'
     return comp
 
 feitas = 0
@@ -127,10 +127,10 @@ for p in sorted((base / "aulas").glob("aula-*.html"), key=lambda p: int(re.searc
     n = int(re.search(r"\d+", p.stem).group())
     i, j = (n - 1) // 6, (n - 1) % 6 + 1
     if i >= len(M.MODULES):
-        sys.exit(f"{p.name}: não há tópico correspondente no v2")
+        sys.exit(f"{p.name}: nêo há tópico correspondente no v2")
     tp = M.MODULES[i]["topics"][j - 1]
     corpo = topico(i, j) + (fechamento(i) if j == 6 else "")
-    resumo = "Texto completo do tópico no OSWork v2" + (" e fechamento do módulo" if j == 6 else "") + ". Não conta no tempo da aula."
+    resumo = "Texto completo do tópico no OSWork v2" + (" e fechamento do módulo" if j == 6 else "") + ". Nêo conta no tempo da aula."
     comp = (f'<details class="complementar">\n  <summary>Material complementar · {E(tp["title"])}<small>{resumo}</small></summary>\n'
             f'  {corpo}\n</details>\n')
     nucleo = re.sub(r"<!--COMP-->.*?<!--/COMP-->", "", s, flags=re.S)

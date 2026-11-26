@@ -102,7 +102,7 @@
         "espacial": [],
         "quizInjusto": 0,
         "longas": [
-          "Você consegue dizer, para cada tarefa que repete, que tipo de modelo ela pede — texto, imagem, vídeo ou classificação — antes de escolher um nome."
+          "Você consegue dizer, para cada tarefa que repete, que tipo de modelo ela pede — texto, imagem, vídeo ou classificaçêo — antes de escolher um nome."
         ],
         "words": 436,
         "nS": 41,
@@ -377,7 +377,7 @@
         "espacial": [],
         "quizInjusto": 0,
         "longas": [
-          "Você consegue escrever uma autorização em cinco partes — objetivo, arquivos, ações, tempo e parada — e pedir um fechamento que diga o que foi feito e como foi verificado."
+          "Você consegue escrever uma autorizaçêo em cinco partes — objetivo, arquivos, ações, tempo e parada — e pedir um fechamento que diga o que foi feito e como foi verificado."
         ],
         "words": 328,
         "nS": 30,
@@ -402,7 +402,7 @@
         "pmin": 10,
         "jarg": [],
         "jargDef": [
-          "instalação",
+          "instalaçêo",
           "api",
           "token",
           "openrouter",

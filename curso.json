@@ -76,7 +76,7 @@
     },
     {
       "titulo": "Módulo 2 · Chat, Work e Desktop",
-      "resumo": "Redigir uma encomenda de trabalho com entradas, saída e revisão.",
+      "resumo": "Redigir uma encomenda de trabalho com entradas, saída e revisêo.",
       "aulas": [
         7,
         8,
@@ -88,7 +88,7 @@
     },
     {
       "titulo": "Módulo 3 · Terminal e Codex na prática",
-      "resumo": "Abrir um projeto de treino no Codex e produzir uma alteração verificável.",
+      "resumo": "Abrir um projeto de treino no Codex e produzir uma alteraçêo verificável.",
       "aulas": [
         13,
         14,
@@ -112,7 +112,7 @@
     },
     {
       "titulo": "Módulo 5 · AGENTS, Skills e memória",
-      "resumo": "Criar instruções de projeto e uma capacidade reutilizável com critério de revisão.",
+      "resumo": "Criar instruções de projeto e uma capacidade reutilizável com critério de revisêo.",
       "aulas": [
         25,
         26,
@@ -124,7 +124,7 @@
     },
     {
       "titulo": "Módulo 6 · Git e GitHub sem perder trabalho",
-      "resumo": "Salvar uma versão, inspecionar diferenças e recuperar uma mudança de treino.",
+      "resumo": "Salvar uma versêo, inspecionar diferenças e recuperar uma mudança de treino.",
       "aulas": [
         31,
         32,
@@ -148,8 +148,8 @@
       ]
     },
     {
-      "titulo": "Módulo 8 · VPS do zero e operação 24/7",
-      "resumo": "Preparar um plano de implantação, supervisão, backup e verificação do serviço.",
+      "titulo": "Módulo 8 · VPS do zero e operaçêo 24/7",
+      "resumo": "Preparar um plano de implantaçêo, supervisêo, backup e verificaçêo do serviço.",
       "aulas": [
         43,
         44,

@@ -3,7 +3,7 @@
 
 Uso (na pasta do curso, antes do traduzir-curso.py):  python3 scripts/semear-traducao.py [--v2 ~/projetos/oswork]
 O v2 guarda o catálogo em i18n/source.json ({id: {"source": texto PT}}) e as traduções em i18n/{en,es}.json ({id: texto}).
-O cache do v6 é {unidade PT (HTML interno escapado): tradução}. Semeia só textos sem marcação (o complementar gera
+O cache do v6 é {unidade PT (HTML interno escapado): traduçêo}. Semeia só textos sem marcaçêo (o complementar gera
 <p>{texto}</p>); trechos em que o complementar.py marcou um termo com .gterm continuam indo para o tradutor.
 Nunca sobrescreve uma entrada que já está no cache.
 """
