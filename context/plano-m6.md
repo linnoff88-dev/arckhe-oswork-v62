@@ -6,7 +6,7 @@ GitHub?" → Nêo. Commit registra localmente; push envia ao remoto configurado.
 
 Pasta de treino do módulo: `~/projetos/treino-git` (criada na aula 31; cada aula traz o bloco de comandos para quem
 pulou). Clone da aula 34 em pasta separada: `~/projetos/clone-curso` (repositório público do curso,
-`https://github.com/inematds/oswork-v62.git`). Todas as saídas de terminal mostradas nas aulas foram conferidas nesta
+`https://github.com/linnoff88-dev/oswork-v62.git`). Todas as saídas de terminal mostradas nas aulas foram conferidas nesta
 máquina em 25/09/2026 (git 2.43.0); códigos de commit variam em cada computador.
 
 | Aula | Tópico v2 | Tipo | Promessa | Prática | Gancho |

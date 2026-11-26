@@ -6,18 +6,18 @@
 </div>
 
 
-Curso do INEMA.CLUB PRO no `formato-curso-v6` (6.2, perfil têÂ©cnico). ConteêÂºdo **integral do OSWork v2**
-(`inematds/oswork`): uma aula curta por têÂ³pico do v2, com o texto completo do têÂ³pico no material complementar
+Curso do ARCKHÉ AI PRO no `formato-curso-v6` (6.2, perfil têÂ©cnico). ConteêÂºdo **integral do OSWork v2**
+(`linnoff88-dev/oswork`): uma aula curta por têÂ³pico do v2, com o texto completo do têÂ³pico no material complementar
 de cada aula. O OSWork v6 (7 aulas para leigo) êÂ© outro curso e continua separado.
 
 - Abrir: `landing.html` ou `curso.html#trilha` ê¢â¬â funciona offline e guarda o progresso no navegador.
 - Estado atual: **curso completo ê¢â¬â 8 mêÂ³dulos, 49 aulas** (auditoria 10/10 em todas; aula 49 = SSH, gh e GitHub Pages). Ainda sem teste com pessoas reais.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://www.inema.club/cursos/288-oswork-v6-2-sua-ia-precisa-de-um-sistema/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha deste curso](https://www.ARCKHÉ AI/cursos/288-oswork-v6-2-sua-ia-precisa-de-um-sistema/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
 
 ## Como êÂ© feito
 
@@ -38,13 +38,13 @@ Atualizar (atenêÂ§êÂ£o: desde a 1.5.1 o material complementar das aula
 ê¢â â `python3 scripts/pos-traducao.py` ê¢â â `python3 scripts/conferir-codigo.py`
 ê¢â â `auditar-curso.cjs` e `testar-motor.cjs` em `curso.html`, `en/curso.html` e `es/curso.html`.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/288-oswork-v6-2-sua-ia-precisa-de-um-sistema/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/288-oswork-v6-2-sua-ia-precisa-de-um-sistema/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 

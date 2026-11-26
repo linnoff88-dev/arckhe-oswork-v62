@@ -4,7 +4,7 @@ Objetivo do v2: montar a casa digital e separar conhecimento de credenciais. Lab
 Fonte: OSWork v2, `MODULES[3]`. Personagens: **Denise** (coordenadora pedagógica) e **Lúcia** (professora de ciências do 8º ano).
 
 Terminal: todas as práticas usam o mesmo terminal do módulo 3, com o comando exato e o que conferir. Tudo acontece na
-pasta de treino `~/projetos` (dados fictícios). Os modelos vêm do kit do v2 (`https://inematds.github.io/oswork/materiais/`).
+pasta de treino `~/projetos` (dados fictícios). Os modelos vêm do kit do v2 (`https://linnoff88-dev.github.io/arckhe-/materiais/`).
 Cada aula dá a saída para quem pulou a anterior (o comando que cria o que falta). O módulo inteiro monta o laboratório do v2:
 pastas (19) → README (20) → config com os 4 arquivos (21) → .env.example (22) → .gitignore (23) → AGENTS.md + "Leia primeiro" (24).
 
