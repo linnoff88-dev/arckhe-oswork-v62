@@ -71,7 +71,7 @@ def main():
     for lang, trocas in TROCAS.items():
         p = ROOT / lang / 'curso.html'
         s = p.read_text(encoding='utf-8')
-        s = s.replace('/oswork-v62/materiais/treino/', f'/oswork-v62/materiais/treino-{lang}/')
+        s = s.replace('/arckhe-oswork-v62/materiais/treino/', f'/arckhe-oswork-v62/materiais/treino-{lang}/')
         for a, b in trocas:
             s = s.replace(a, b)
         p.write_text(s, encoding='utf-8')
