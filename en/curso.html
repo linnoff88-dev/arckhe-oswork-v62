@@ -2,6 +2,7 @@
 
 <html data-theme="papel" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="oswork62-en" name="curso"/>
@@ -2948,9 +2949,9 @@ subject to your permission settings. â¦
 <p class="psafe">This block creates a new folder and downloads three sample files from the course website into it. Nothing outside the folder is touched. Use the block only in this new folder: in another folder, it would replace a README.md that was already there. Did you see "A subfolder or file already exists"? The folder was already there from before; continue, the other commands will work. Did a curl line respond with "curl: (6)"? The internet connection failed: check your connection and run only that line again. Did it respond with "curl: (22)"? The file isn't on the website: there's no point in repeating it; let the course group know.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">mkdir "%USERPROFILE%\projetos\meu-primeiro-projeto\entradas"
 cd "%USERPROFILE%\projetos\meu-primeiro-projeto"
-curl -fsSL -o README.md https://linnoff88-dev.github.io/arckhe-/materiais/treino-en/README.md
-curl -fsSL -o AGENTS.md https://linnoff88-dev.github.io/arckhe-/materiais/treino-en/AGENTS.md
-curl -fsSL -o entradas\reuniao.txt https://linnoff88-dev.github.io/arckhe-/materiais/treino-en/reuniao.txt
+curl -fsSL -o README.md https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/treino-en/README.md
+curl -fsSL -o AGENTS.md https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/treino-en/AGENTS.md
+curl -fsSL -o entradas\reuniao.txt https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/treino-en/reuniao.txt
 cd
 dir /b</pre></div>
 <ol class="psteps">
@@ -3606,7 +3607,7 @@ Ln 1, Col 1        UTF-8</span></code></pre>
 <p class="pgoal">Youâre done when type shows the headings with # and youâve read each section and added your own text or "to be determined". About 10 minutes, at the computer.</p>
 <p class="psafe">The template is a text file from the course kit, with no oneâs personal data. Note: the second line replaces a README.md that already exists in this folder. Have you already written one? Skip that line. Didnât do the previous lesson? Run this first: mkdir "%USERPROFILE%\projetos\meu-primeiro-projeto"</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">cd "%USERPROFILE%\projetos\meu-primeiro-projeto"
-curl -fsSL https://linnoff88-dev.github.io/arckhe-/materiais/README-projeto.md -o README.md
+curl -fsSL https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/README-projeto.md -o README.md
 notepad README.md</pre></div>
 <ol class="psteps">
 <li><label><input data-ptask="1" type="checkbox"/> <span>Paste the three lines. The first enters the folder. The second uses curl, which downloads a file from the internet: it gets the template from the kit, and -o saves it with the name README.md. The third opens the file in Notepad.</span></label></li>
@@ -3774,10 +3775,10 @@ A definir.</span></code></pre>
 <p class="pgoal">Youâre done when dir /b shows the four files and youâve written down, on paper, the file for each of the five notes. About 10 minutes, at the computer, in the <span class="gterm" data-def="A text program where you type commands for the computer to run. Module 3 teaches you how to open and use it." data-gl="terminal">terminal</span> from module 3.</p>
 <p class="psafe">The templates are text files from the course kit, and the notes are fictional. If youâve already written in one of these four files, skip its line: curl overwrites a file with the same name. Did a line fail? curl shows an error message right below it; run just that one again. Havenât done lesson 1 of this module? Run this first: mkdir "%USERPROFILE%\projetos\config"</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">cd "%USERPROFILE%\projetos\config"
-curl -fsSL https://linnoff88-dev.github.io/arckhe-/materiais/memoria.md -o memoria.md
-curl -fsSL https://linnoff88-dev.github.io/arckhe-/materiais/decisoes.md -o decisoes.md
-curl -fsSL https://linnoff88-dev.github.io/arckhe-/materiais/dicas.md -o dicas.md
-curl -fsSL https://linnoff88-dev.github.io/arckhe-/materiais/falhas.md -o falhas.md
+curl -fsSL https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/memoria.md -o memoria.md
+curl -fsSL https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/decisoes.md -o decisoes.md
+curl -fsSL https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/dicas.md -o dicas.md
+curl -fsSL https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/falhas.md -o falhas.md
 dir /b</pre></div>
 <p><b>The five notes (fictional):</b> 1) "I prefer to send notices to families in up to five lines." 2) "The newsletter goes in PDF starting in September, because not all families open spreadsheets." 3) "To combine the monthâs minutes: first request the list of the read files, then the summary." 4) "The meeting summary included a date that wasnât in the minutes; the fix was to ask the AI to leave a blank space when the date is missing." 5) "Reports always have the open items at the end."</p>
 <ol class="psteps">
@@ -4099,7 +4100,7 @@ saidas</span></code></pre>
 <p class="pgoal">Youâre done when findstr shows the .env and !.env.example lines, numbered, and dir lists .gitignore. About 8 minutes, on a computer, in the <span class="gterm" data-def="A program where you type commands for the computer to run. Module 3 teaches you how to open and use it." data-gl="terminal">terminal</span>.</p>
 <p class="psafe">The template is a text file from the course kit and doesnât store anything by itself: it only becomes a rule when Git comes in, in module 6. Note: the second line replaces a .gitignore that may already exist in this folder. Havenât done lesson 1 of this module? Run this first: mkdir "%USERPROFILE%\projetos\meu-primeiro-projeto"</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">cd "%USERPROFILE%\projetos\meu-primeiro-projeto"
-curl -fsSL https://linnoff88-dev.github.io/arckhe-/materiais/gitignore.txt -o .gitignore
+curl -fsSL https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/gitignore.txt -o .gitignore
 findstr /n "^" .gitignore
 dir /b</pre></div>
 <ol class="psteps">
@@ -4259,7 +4260,7 @@ memoria.md</span></code></pre>
 <p class="pgoal">Ready when dir /b lists the three paths without errors, the README has the Read first section, and both config files have todayâs date. About 10 minutes, on a computer, in the <span class="gterm" data-def="A text program where you type commands for the computer to run. Lesson 3 teaches you how to open and use it." data-gl="terminal">terminal</span>.</p>
 <p class="psafe">The files are from the course kit and contain fictional data. Nothing is replaced: the second line only downloads the kitâs AGENTS.md if the folder doesnât already have one. Did the last dir report "File not found"? Go back to the lesson that creates whatâs missing: README in lesson 2 of this module, config in lesson 3.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">cd "%USERPROFILE%\projetos\meu-primeiro-projeto"
-dir /b AGENTS.md || curl -fsSL https://linnoff88-dev.github.io/arckhe-/materiais/AGENTS-projeto.md -o AGENTS.md
+dir /b AGENTS.md || curl -fsSL https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/AGENTS-projeto.md -o AGENTS.md
 dir /b AGENTS.md ..\config\decisoes.md ..\config\memoria.md
 notepad README.md</pre></div>
 <ol class="psteps">
@@ -5898,7 +5899,7 @@ echo rascunho pessoal, fica fora do Git&gt; notas-privadas.txt</pre></div>
 <p data-ex="coordenadora" data-exlbl="In practice Â· Coordinator">The teaching network stores report templates in a public repository. Denise cloned it into a single folder just for that, far from her report folder.</p>
 <figure class="largo"><div class="terminal"><div class="tela-top"><i></i><i></i><i></i><span>Command Prompt</span></div>
 <pre><code><span class="pr">C:\Users\lucia&gt;</span> cd "%USERPROFILE%\projetos"
-<span class="pr">C:\Users\lucia\projetos&gt;</span> git clone https://github.com/linnoff88-dev/oswork-v62.git clone-curso
+<span class="pr">C:\Users\lucia\projetos&gt;</span> git clone https://github.com/linnoff88-dev/arckhe-oswork-v62.git clone-curso
 <span class="out">Cloning into 'clone-curso'...</span>
 <span class="pr">C:\Users\lucia\projetos&gt;</span> cd clone-curso</code></pre>
 <p class="tela-nota">"Cloning into" means "copying to". The last word on the second line is the name of the new folder.</p></div>
@@ -5976,7 +5977,7 @@ and have 1 and 1 different commits each, respectively.</span></code></pre>
 <p class="psafe">The clone goes into a new folder, clone-curso, separate from the training folder. No programs are run. If you see "destination path 'clone-curso' already exists", you cloned before: continue from block 2.</p>
 <p><b>Block 1</b> Â· clone:</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">cd "%USERPROFILE%\projetos"
-git clone https://github.com/linnoff88-dev/oswork-v62.git clone-curso</pre></div>
+git clone https://github.com/linnoff88-dev/arckhe-oswork-v62.git clone-curso</pre></div>
 <p><b>Block 2</b> Â· enter and check:</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">cd "%USERPROFILE%\projetos\clone-curso"
 git status
@@ -6252,8 +6253,8 @@ git commit -m "Cria README e lista do que nêo guardar"</pre></div>
 <span class="pr">C:\Users\lucia\projetos\treino-git&gt;</span> git remote -v
 <span class="pr">C:\Users\lucia\projetos\treino-git&gt;</span> cd "%USERPROFILE%\projetos\clone-curso"
 <span class="pr">C:\Users\lucia\projetos\clone-curso&gt;</span> git remote -v
-<span class="out">origin	https://github.com/linnoff88-dev/oswork-v62.git (fetch)
-origin	https://github.com/linnoff88-dev/oswork-v62.git (push)</span></code></pre>
+<span class="out">origin	https://github.com/linnoff88-dev/arckhe-oswork-v62.git (fetch)
+origin	https://github.com/linnoff88-dev/arckhe-oswork-v62.git (push)</span></code></pre>
 <p class="tela-nota">In the training, nothing: thereâs no destination. In the clone, the destination is the linnoff88-dev account, which isnât yours; you donât have permission to send there.</p></div>
 <figcaption>"fetch" is where the folder pulls from; "push" is where it sends to. Here, the same address.</figcaption></figure>
 </section>
@@ -6319,7 +6320,7 @@ git --no-pager show --stat</pre></div>
 4. Secrets: &lt;none, or which file&gt;
 Decision: &lt;send Â· don't send&gt;, because &lt;reason&gt;</pre></div>
 <details class="mais"><summary>Look at the filled-in clone folder check by a teacher</summary>
-<p><b>Folder:</b> clone-curso.<br/><b>1. Destination:</b> github.com/linnoff88-dev/oswork-v62, course account.<br/><b>2. Status:</b> clean.<br/><b>3. Versions that would go:</b> none; the status says up to date with origin/main.<br/><b>4. Secrets:</b> none from me.<br/><b>Decision:</b> don't send, because the destination account isn't mine and I didn't change anything.</p>
+<p><b>Folder:</b> clone-curso.<br/><b>1. Destination:</b> github.com/linnoff88-dev/arckhe-oswork-v62, course account.<br/><b>2. Status:</b> clean.<br/><b>3. Versions that would go:</b> none; the status says up to date with origin/main.<br/><b>4. Secrets:</b> none from me.<br/><b>Decision:</b> don't send, because the destination account isn't mine and I didn't change anything.</p>
 </details>
 <ol class="psteps">
 <li><label><input data-ptask="1" type="checkbox"/> <span>Paste Block 1 and fill in the training folder check.</span></label></li>
@@ -6637,7 +6638,7 @@ vendas.csv</span>
 <p class="psafe">You create a brand-new bot, just yours, and you only touch the kit folder. None of the commands here delete anything. If the token shows up in any screenshot, stop, revoke it in BotFather, and redo the last step with the new token.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">mkdir "%USERPROFILE%\projetos\oswork-kit"
 cd "%USERPROFILE%\projetos\oswork-kit"
-curl -fsSL -o oswork-kit.zip https://linnoff88-dev.github.io/arckhe-/materiais/oswork-kit.zip
+curl -fsSL -o oswork-kit.zip https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/oswork-kit.zip
 tar -xf oswork-kit.zip
 cd bot
 if not exist .env copy .env.example .env
@@ -6645,7 +6646,7 @@ dir /b</pre></div>
 <ol class="psteps">
 <li><label><input data-ptask="1" type="checkbox"/> <span>On your computer, open Telegram with your account: the app or web.telegram.org. It shows a QR code; on your phone, go to Settings âº Devices âº Connect a device and point the camera at the code. Don't use Telegram yet? Install it on your phone and create your account first.</span></label></li>
 <li><label><input data-ptask="2" type="checkbox"/> <span>In Telegram on your computer, open the official BotFather, send /newbot, and answer the questions. Don't take a screenshot of the reply with the token.</span></label></li>
-<li><label><input data-ptask="3" type="checkbox"/> <span>Paste the block into cmd (multi-line warning: "Paste anyway"). It creates the oswork-kit folder inside projetos, downloads the kit from the <a href="https://linnoff88-dev.github.io/arckhe-/materiais/" rel="noopener" target="_blank">OSWork materials page</a>, extracts it with tar, goes into the bot folder, and creates .env only if it doesn't already exist. Check for .env and .env.example in the dir listing.</span></label></li>
+<li><label><input data-ptask="3" type="checkbox"/> <span>Paste the block into cmd (multi-line warning: "Paste anyway"). It creates the oswork-kit folder inside projetos, downloads the kit from the <a href="https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/" rel="noopener" target="_blank">OSWork materials page</a>, extracts it with tar, goes into the bot folder, and creates .env only if it doesn't already exist. Check for .env and .env.example in the dir listing.</span></label></li>
 <li><label><input data-ptask="4" type="checkbox"/> <span>Copy the token from the conversation with BotFather and run <code>notepad .env</code>. On the first line, click just after the = sign and press Delete to remove only the word preencha_localmente, through the end of the line. Paste the token with Ctrl+V. The line should be TELEGRAM_BOT_TOKEN= followed by the token, with no space. The token is long; it's normal if the line extends past the window. Save with Ctrl+S and close.</span></label></li>
 </ol>
 <details class="mais"><summary>What you see in Notepad</summary>
@@ -7405,7 +7406,7 @@ py bot.py</code></pre><h4>Ready criterion</h4><p>Run a restricted query bot and 
 <h3 class="ph">Fill in the first part of the VPS plan</h3>
 <p class="pgoal">Ready when the six lines have an answer, or "to be defined" with a name next to it. About 8 minutes, on your computer or phone.</p>
 <p class="psafe">Nothing is contracted in this lesson. Without the kit, copy the template into a note on your phone. Donât write down a password or card details in the plan.</p>
-<p><b>Where the plan is:</b> the file <code>plano-vps.md</code> comes in the course kit, the oswork-kit.zip from the <a href="https://linnoff88-dev.github.io/arckhe-/materiais/" rel="noopener" target="_blank">OSWork materials page</a>. The plan has five parts: Before contracting, Access, Service, Observed checks, and Routine. Today you fill in the first one; the others come in the next lessons.</p>
+<p><b>Where the plan is:</b> the file <code>plano-vps.md</code> comes in the course kit, the oswork-kit.zip from the <a href="https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/" rel="noopener" target="_blank">OSWork materials page</a>. The plan has five parts: Before contracting, Access, Service, Observed checks, and Routine. Today you fill in the first one; the others come in the next lessons.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">OPERATION PLAN Â· BEFORE CONTRACTING
 Work that needs to keep running without the notebook: &lt;ex.: training bot responding to /status&gt;
 Technical owner: &lt;your name or the person who will take care of it&gt;
@@ -7981,11 +7982,11 @@ Restart=on-failure</span></code></pre>
 <h3 class="ph">Adapt the kit unit to your user</h3>
 <p class="pgoal">Youâre done when grep shows your username and your path in all four fields. About 10 minutes, on the VPS, using the ssh from lesson 44.</p>
 <p class="psafe">You edit a text file without connecting anything: without a VPS, nothing runs. Work on an unzipped copy of the kit. Made a mistake? Unzip it again. Donât have a VPS yet? Use the Notepad version in the box after the step-by-step instructions.</p>
-<p><b>Where to find the unit:</b> in the course kit, oswork-kit.zip from the <a href="https://linnoff88-dev.github.io/arckhe-/materiais/" rel="noopener" target="_blank">OSWork materials page</a>. On the VPS, the block below downloads the kit with curl, unzips it with <span class="gterm" data-def="Programming language. The bot in the course kit is written in it." data-gl="python">Python</span>, which comes with <span class="gterm" data-def="Popular version of Linux, common on servers." data-gl="ubuntu">Ubuntu</span>, and opens the unit in <span class="gterm" data-def="Text editor that opens inside the Linux terminal on the VPS. Ctrl+O saves the file and Ctrl+X exits." data-gl="nano">nano</span>, the editor that runs inside the terminal. The path included in the kit points to the course repository; change it to where the bot will live on the VPS.</p>
+<p><b>Where to find the unit:</b> in the course kit, oswork-kit.zip from the <a href="https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/" rel="noopener" target="_blank">OSWork materials page</a>. On the VPS, the block below downloads the kit with curl, unzips it with <span class="gterm" data-def="Programming language. The bot in the course kit is written in it." data-gl="python">Python</span>, which comes with <span class="gterm" data-def="Popular version of Linux, common on servers." data-gl="ubuntu">Ubuntu</span>, and opens the unit in <span class="gterm" data-def="Text editor that opens inside the Linux terminal on the VPS. Ctrl+O saves the file and Ctrl+X exits." data-gl="nano">nano</span>, the editor that runs inside the terminal. The path included in the kit points to the course repository; change it to where the bot will live on the VPS.</p>
 <p><b>Run on the VPS</b> to download and open:</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">mkdir -p ~/projetos/oswork-kit
 cd ~/projetos/oswork-kit
-curl -fsSL -o oswork-kit.zip https://linnoff88-dev.github.io/arckhe-/materiais/oswork-kit.zip
+curl -fsSL -o oswork-kit.zip https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/oswork-kit.zip
 python3 -m zipfile -e oswork-kit.zip .
 cd bot
 nano oswork-bot.service</pre></div>
@@ -8148,7 +8149,7 @@ Agenda,55.00</span></code></pre>
 <h3 class="ph">Do it and restore a real backup</h3>
 <p class="pgoal">Youâre done when the diff shows nothing and the restored copy totals 100.00. About 10 minutes, on the VPS, using the ssh from lesson 44.</p>
 <p class="psafe">You only copy a file with fictional data; nothing is deleted. In the practice exercise, the copy stays on the VPS itself; in a real operation, it would go outside the machine. Donât have a VPS yet? Do the same exercise in <span class="gterm" data-def="Command Prompt, the terminal that comes with Windows. The course commands through module 7 are written for it." data-gl="cmd">cmd</span>, in the box after the step-by-step instructions.</p>
-<p><b>Where the file is:</b> <code>vendas.csv</code> comes in the bot folder of the course kit, oswork-kit.zip, from the <a href="https://linnoff88-dev.github.io/arckhe-/materiais/" rel="noopener" target="_blank">OSWork materials page</a>. The lines below assume the kit is unzipped on the VPS at <code>~/projetos/oswork-kit</code>, as in the previous lesson; if itâs somewhere else, change only the first line. The <span class="gterm" data-def="A program where you type commands for the computer to run. Module 3 teaches you how to open and use it." data-gl="terminal">terminal</span> needs to return vendas.csv when you run ls.</p>
+<p><b>Where the file is:</b> <code>vendas.csv</code> comes in the bot folder of the course kit, oswork-kit.zip, from the <a href="https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/" rel="noopener" target="_blank">OSWork materials page</a>. The lines below assume the kit is unzipped on the VPS at <code>~/projetos/oswork-kit</code>, as in the previous lesson; if itâs somewhere else, change only the first line. The <span class="gterm" data-def="A program where you type commands for the computer to run. Module 3 teaches you how to open and use it." data-gl="terminal">terminal</span> needs to return vendas.csv when you run ls.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">cd ~/projetos/oswork-kit/bot
 ls vendas.csv
 mkdir -p ~/copias-oswork ~/restauracao-teste
@@ -8328,7 +8329,7 @@ Hi denise-coordenacao! You've successfully authenticated, but GitHub does not pr
 <p><b>Block 2</b> Â· the practice page. You can paste this all at once: no command asks a question. If the terminal warns that the text has multiple lines, choose to paste it anyway; thatâs normal. curl downloads a ready-made page from the course site, titled Minha página de treino.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">mkdir "%USERPROFILE%\projetos\minha-pagina"
 cd "%USERPROFILE%\projetos\minha-pagina"
-curl -fsSL -o index.html https://linnoff88-dev.github.io/arckhe-/materiais/treino-en/index.html
+curl -fsSL -o index.html https://linnoff88-dev.github.io/arckhe-oswork-v62/arckhe-/materiais/treino-en/index.html
 git init -b main
 git add index.html
 git commit -m "Primeira página"
