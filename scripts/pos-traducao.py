@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Depois de traduzir-curso.py: acerta nos en/ e es/ o que o tradutor nêo toca.
+"""Depois de traduzir-curso.py: acerta nos en/ e es/ o que o tradutor não toca.
 1. Endereço dos arquivos de treino: /materiais/treino/ -> /materiais/treino-en|es/.
 2. Respostas do Windows dentro das telas de terminal (<span class="out">), que ficam em português,
    pelas mensagens reais do Windows em inglês e espanhol, e as linhas rem/→ do curso.
@@ -11,9 +11,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 TROCAS = {
     'en': [
-        ("'codex' nêo é reconhecido como um comando interno\nou externo, um programa operável ou um arquivo em lotes.",
+        ("'codex' não é reconhecido como um comando interno\nou externo, um programa operável ou um arquivo em lotes.",
          "'codex' is not recognized as an internal or external command,\noperable program or batch file."),
-        (' O volume na unidade C nêo tem nome.', ' Volume in drive C has no label.'),
+        (' O volume na unidade C não tem nome.', ' Volume in drive C has no label.'),
         (' O Número de Série do Volume é 1A2B-3C4D', ' Volume Serial Number is 1A2B-3C4D'),
         (' Pasta de C:\\Users\\denise', ' Directory of C:\\Users\\denise'),
         ('               0 arquivo(s)              0 bytes', '               0 File(s)              0 bytes'),
@@ -25,21 +25,21 @@ TROCAS = {
         ('Comparando os arquivos meu-primeiro-projeto-antes\\README.md e MEU-PRIMEIRO-PROJETO\\README.MD',
          'Comparing files meu-primeiro-projeto-antes\\README.md and MEU-PRIMEIRO-PROJETO\\README.MD'),
         ('FC: nenhuma diferença encontrada', 'FC: no differences encountered'),
-        ('  - Nêo envie nem publique nada.', '  - Do not send or publish anything.'),
-        ('  - Todo resultado vem com a verificaçêo que você observou.', '  - Every result comes with the verification you observed.'),
-        ('  - Esta tarefa nêo autoriza publicar nada.', '  - This task does not authorize publishing anything.'),
+        ('  - Não envie nem publique nada.', '  - Do not send or publish anything.'),
+        ('  - Todo resultado vem com a verificação que você observou.', '  - Every result comes with the verification you observed.'),
+        ('  - Esta tarefa não autoriza publicar nada.', '  - This task does not authorize publishing anything.'),
         ('Instalado com êxito', 'Successfully installed'),
-        ('Arquivo nêo encontrado', 'File Not Found'),
-        ('O sistema nêo pode encontrar o arquivo especificado.', 'The system cannot find the file specified.'),
+        ('Arquivo não encontrado', 'File Not Found'),
+        ('O sistema não pode encontrar o arquivo especificado.', 'The system cannot find the file specified.'),
         ('rem fechou e abriu o cmd de novo', 'rem closed and reopened cmd'),
         ('rem fechou o cmd e abriu outro', 'rem closed cmd and opened a new one'),
         ('→ o navegador abre; entre com a conta do ChatGPT e volte ao cmd', '→ the browser opens; sign in with your ChatGPT account and come back to cmd'),
         ('Prompt de Comando', 'Command Prompt'),
     ],
     'es': [
-        ("'codex' nêo é reconhecido como um comando interno\nou externo, um programa operável ou um arquivo em lotes.",
+        ("'codex' não é reconhecido como um comando interno\nou externo, um programa operável ou um arquivo em lotes.",
          "'codex' no se reconoce como un comando interno o externo,\nprograma o archivo por lotes ejecutable."),
-        (' O volume na unidade C nêo tem nome.', ' El volumen de la unidad C no tiene etiqueta.'),
+        (' O volume na unidade C não tem nome.', ' El volumen de la unidad C no tiene etiqueta.'),
         (' O Número de Série do Volume é 1A2B-3C4D', ' El número de serie del volumen es: 1A2B-3C4D'),
         (' Pasta de C:\\Users\\denise', ' Directorio de C:\\Users\\denise'),
         ('               0 arquivo(s)              0 bytes', '               0 archivos              0 bytes'),
@@ -51,17 +51,17 @@ TROCAS = {
         ('Comparando os arquivos meu-primeiro-projeto-antes\\README.md e MEU-PRIMEIRO-PROJETO\\README.MD',
          'Comparando archivos meu-primeiro-projeto-antes\\README.md y MEU-PRIMEIRO-PROJETO\\README.MD'),
         ('FC: nenhuma diferença encontrada', 'FC: no se encontraron diferencias'),
-        ('  - Nêo envie nem publique nada.', '  - No envíes ni publiques nada.'),
-        ('  - Todo resultado vem com a verificaçêo que você observou.', '  - Todo resultado viene con la verificación que observaste.'),
-        ('  - Esta tarefa nêo autoriza publicar nada.', '  - Esta tarea no autoriza publicar nada.'),
+        ('  - Não envie nem publique nada.', '  - No envíes ni publiques nada.'),
+        ('  - Todo resultado vem com a verificação que você observou.', '  - Todo resultado viene con la verificación que observaste.'),
+        ('  - Esta tarefa não autoriza publicar nada.', '  - Esta tarea no autoriza publicar nada.'),
         ('Instalado com êxito', 'Instalado correctamente'),
-        ('Arquivo nêo encontrado', 'No se encuentra el archivo'),
-        ('O sistema nêo pode encontrar o arquivo especificado.', 'El sistema no puede encontrar el archivo especificado.'),
+        ('Arquivo não encontrado', 'No se encuentra el archivo'),
+        ('O sistema não pode encontrar o arquivo especificado.', 'El sistema no puede encontrar el archivo especificado.'),
         ('rem fechou e abriu o cmd de novo', 'rem cerró y volvió a abrir el cmd'),
         ('rem fechou o cmd e abriu outro', 'rem cerró el cmd y abrió otro'),
         ('→ o navegador abre; entre com a conta do ChatGPT e volte ao cmd', '→ se abre el navegador; entra con la cuenta de ChatGPT y vuelve al cmd'),
         ('rem Edite o .env localmente; nunca compartilhe valores.', 'rem Edita el .env localmente; nunca compartas los valores.'),
-        ('rem Preencha ALLOWED_USER_IDS com seu ID e encerre a identificaçêo.', 'rem Completa ALLOWED_USER_IDS con tu ID y termina la identificación.'),
+        ('rem Preencha ALLOWED_USER_IDS com seu ID e encerre a identificação.', 'rem Completa ALLOWED_USER_IDS con tu ID y termina la identificación.'),
         ('Prompt de Comando', 'Símbolo del sistema'),
     ],
 }

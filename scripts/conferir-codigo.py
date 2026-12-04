@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Confere se a traduçêo nêo estragou os comandos: compara, aula por aula, os blocos copiáveis
+"""Confere se a tradução não estragou os comandos: compara, aula por aula, os blocos copiáveis
 (pre.pcode) do PT com os do EN e do ES. Compara só o "esqueleto" de cada linha: o comando,
 as opções (/b, -e, --id), os caminhos com \\ ou %USERPROFILE% e os endereços http.
 Uso: python3 scripts/conferir-codigo.py   (sai com 1 se houver diferença)
