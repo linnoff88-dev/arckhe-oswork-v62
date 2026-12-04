@@ -11,9 +11,9 @@ de cada aula. O OSWork v6 (7 aulas para leigo) é outro curso e continua separad
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-oswork-v62/cursos/288-oswork-v6-2-sua-ia-precisa-de-um-sistema/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-oswork-v62/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-oswork-v62/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-oswork-v62/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-oswork-v62/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-oswork-v62/)
 
 ## Como é feito
 
@@ -37,7 +37,7 @@ Atualizar (atenção: desde a 1.5.1 o material complementar das aulas 13–49 fo
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-oswork-v62/cursos/288-oswork-v6-2-sua-ia-precisa-de-um-sistema/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-oswork-v62/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-oswork-v62/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-oswork-v62/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-oswork-v62/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-oswork-v62/)
 <!-- /arckhe-backlink:v1 -->
