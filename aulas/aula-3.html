@@ -1,139 +1,35 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-3" data-aula="3" data-tempo="15min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Módulo 1 · Aula 3 de 6</p>
-  <h1>Modelo e esforço são <em>dois controles</em></h1>
-  <figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-oswork-v62/aulas/" width="1280" height="720" alt="Uma professora compara duas planilhas impressas lado a lado com um marca-texto, com o notebook aberto na mesa."></figure>
-  <p class="promise">Você consegue repetir um pedido mudando só o esforço de raciocínio e dizer, com uma evidência, se o resultado melhorou.</p>
-  <p class="why">Muita gente liga o esforço máximo em toda tarefa, por garantia. Isso pode gastar mais tempo e mais consumo sem melhorar nada. E nenhum esforço traz de volta o documento que faltou no pedido.</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>O <b>modelo</b> é o mecanismo; o <b>esforço</b> é uma configuração dele.</li>
-      <li>Comece pelo padrão. Complete as entradas antes de subir o esforço.</li>
-      <li>Para comparar, mude um controle só e mantenha o resto igual.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">1</span>Dois eixos diferentes</h2>
-  <p>O modelo é o mecanismo escolhido. O esforço de raciocínio é uma configuração desse mecanismo: quanto ele analisa antes de responder.</p>
-  <p>Níveis mais altos podem gastar mais tempo e mais <span class="gterm" data-gl="token" data-def="Pedaço de texto, como uma palavra curta ou parte de uma palavra, que o modelo lê e escreve. O uso e a cobrança costumam ser medidos em tokens.">tokens</span>. Os nomes do seletor mudam entre o Chat, o <span class="gterm" data-gl="work" data-def="Modo do ChatGPT em que você entrega uma tarefa maior e recebe o resultado pronto depois, sem acompanhar cada resposta.">Work</span> e o <span class="gterm" data-gl="codex" data-def="Agente de programação da OpenAI que trabalha numa pasta do seu computador, a partir do terminal. O curso o instala no módulo 3.">Codex</span>. Não existe uma lista única de níveis que valha para todos os produtos.</p>
-  <p data-ex="coordenadora">Denise achava que trocar o nível era trocar de IA. Descobriu que, no mesmo modelo, dá para pedir uma resposta rápida ou uma análise mais longa.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Seletor do chat</span></div>
-      <div class="janela-body">
-        <div class="item botao"><span class="pin">1</span> Modelo: [o modelo escolhido]</div>
-        <div class="item botao"><span class="pin">2</span> Esforço: [nível atual] · [nível acima]</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>Primeiro controle: qual mecanismo trabalha.</span></li>
-      <li><span class="pin">2</span><span>Segundo controle: quanto ele analisa. Os nomes dos níveis variam de produto para produto.</span></li>
-    </ol>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">2</span>Mais esforço não traz o arquivo que faltou</h2>
-  <p>Aumentar o esforço não fornece um documento que ficou de fora. Se a resposta depende de um dado, o dado precisa estar no pedido.</p>
-  <p>Primeiro complete as entradas. Depois avalie se o problema pede mais análise.</p>
-  <p data-ex="professora">Lúcia queria saber por que a planilha de notas da secretaria discordava da dela. No esforço máximo, sem as planilhas, recebeu hipóteses gerais. No padrão, com as duas planilhas coladas, recebeu a linha exata da diferença.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Esforço máximo, sem planilhas</span><p><b>Pedido:</b> "Por que as duas planilhas de notas não batem?"</p><p><b>Resultado:</b> uma lista de causas possíveis, sem apontar nenhuma.</p></div>
-      <div class="depois"><span class="rot">Padrão, com as duas planilhas</span><p><b>Pedido:</b> o mesmo, com as duas planilhas coladas.</p><p><b>Resultado:</b> "[aluno] tem nota diferente na [avaliação] entre as duas versões."</p></div>
-      <p class="saldo"><b>Saldo:</b> a entrada certa resolveu o que o controle no máximo não resolveu.</p>
-    </div>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">3</span>Comece pelo padrão</h2>
-  <p>Para a maioria das tarefas do dia a dia, o esforço padrão resolve. Reserve mais análise para o que envolve várias etapas ou muitos dados.</p>
-  <p data-ex="coordenadora">Denise precisava reescrever um convite de cinco linhas para a reunião de pais. No padrão, a resposta veio em segundos e servia.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA · esforço padrão</span></div>
-      <div class="tela-body">
-        <p class="msg eu"><span class="quem">Você</span>Reescreva este convite em tom cordial, em até cinco linhas. Mantenha a data e o horário exatamente como estão.
-[convite colado]</p>
-        <p class="msg ia ok"><span class="quem">IA</span>Queridas famílias, convidamos vocês para [o evento do convite] no dia [data do convite], às [horário do convite]…</p>
-      </div>
-      <p class="tela-nota bom">Tarefa curta e bem definida: o padrão basta.</p>
-    </div>
-  </figure>
-  <div class="quiz" data-answer="b">
-    <p class="qk">Teste-se</p>
-    <p class="q">Primeira rodada: esforço padrão, uma planilha. Segunda rodada: esforço máximo, duas planilhas. A segunda saiu melhor. O que dá para concluir sobre o esforço?</p>
-    <button class="opt" data-k="a" data-fb="Pode ter sido a segunda planilha. Com dois controles mudando, não dá para separar.">Que o esforço máximo ajudou</button>
-    <button class="opt" data-k="b" data-fb="Mudaram o esforço e o material ao mesmo tempo. Para saber, repita mudando um só.">Nada, porque mudaram duas coisas</button>
-    <button class="opt" data-k="c" data-fb="A primeira rodada nem teve o mesmo material; ela não prova nada sobre o padrão.">Que o esforço padrão não serve</button>
-    <p class="qfb" aria-live="polite"></p>
-  </div>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">4</span>Compare em condições iguais</h2>
-  <p>Para saber se o esforço ajudou, repita o mesmo pedido, com o mesmo material, no mesmo modelo. Mude só o esforço.</p>
-  <p>Depois registre: houve uma melhora que você consegue mostrar? Um fato a mais, um erro a menos, uma conta certa. "Ficou melhor" sem evidência não conta.</p>
-  <p data-ex="professora">Lúcia pediu a mesma correção comentada duas vezes. No nível mais alto, apareceu um erro de unidade que o padrão tinha deixado passar. Ela anotou qual foi.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Registro do teste de Lúcia</span></div>
-      <div class="janela-body">
-        <div class="item doc"><span class="pin">1</span> Pedido: igual nas duas rodadas</div>
-        <div class="item doc"><span class="pin">2</span> Material: a mesma resposta do aluno</div>
-        <div class="item doc"><span class="pin">3</span> Esforço: padrão → mais análise</div>
-        <div class="item doc"><span class="pin">4</span> Melhora demonstrável: apontou o erro de unidade (km em vez de m)</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>O pedido não muda.</span></li>
-      <li><span class="pin">2</span><span>O material não muda.</span></li>
-      <li><span class="pin">3</span><span>Só um controle muda.</span></li>
-      <li><span class="pin">4</span><span>A melhora é algo que você aponta com o dedo.</span></li>
-    </ol>
-  </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Seu chat pode não mostrar um controle de esforço: depende do produto e do plano. Nesse caso, anote "sem controle de esforço" no registro e faça outra comparação de um controle só: troque apenas o modelo. É um teste diferente, mas o método é o mesmo. Sem nenhum dos dois controles? Compare dois chats que você já usa, com o mesmo pedido e o mesmo material.</p></div>
-</section>
-
-<section class="practice" data-mode="prompt">
-  <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
-  <h3 class="ph">Rode o mesmo pedido em dois níveis de esforço</h3>
-  <p class="pgoal">Pronto quando o registro disser se houve melhora demonstrável, com a evidência. Cerca de 10 minutos, no chat que você já usa. Procure o controle de esforço perto da caixa de mensagem ou no seletor de modelo; às vezes ele aparece como uma opção de raciocínio ou de "pensar mais".</p>
-  <p class="psafe">Use um material seu que não seja sigiloso, ou invente um curto. Se as duas respostas saírem iguais, isso também é um resultado: o padrão basta para essa tarefa.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">PEDIDO (igual nas duas rodadas)
+<style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <section class="view" id="v-aula-3" data-aula="3" data-tempo="15min"> <div class="aula"> <header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <p class="kicker">Módulo 1 · Aula 3 de 6</p> <h1>Modelo e esforço são <em>dois controles</em></h1> <figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-oswork-v62/aulas/" width="1280" height="720" alt="Uma professora compara duas planilhas impressas lado a lado com um marca-texto, com o notebook aberto na mesa."></figure> <p class="promise">Você consegue repetir um pedido mudando só o esforço de raciocínio e dizer, com uma evidência, se o resultado melhorou.</p> <p class="why">Muita gente liga o esforço máximo em toda tarefa, por garantia. Isso pode gastar mais tempo e mais consumo sem melhorar nada. E nenhum esforço traz de volta o documento que faltou no pedido.</p> <div class="em1min"> <p class="k">Em 1 minuto</p> <ol> <li>O <b>modelo</b> é o mecanismo; o <b>esforço</b> é uma configuração dele.</li> <li>Comece pelo padrão. Complete as entradas antes de subir o esforço.</li> <li>Para comparar, mude um controle só e mantenha o resto igual.</li> </ol> </div> </header> <section class="step" data-kind="fundamento"> <h2><span class="n">1</span>Dois eixos diferentes</h2> <p>O modelo é o mecanismo escolhido. O esforço de raciocínio é uma configuração desse mecanismo: quanto ele analisa antes de responder.</p> <p>Níveis mais altos podem gastar mais tempo e mais <span class="gterm" data-gl="token" data-def="Pedaço de texto, como uma palavra curta ou parte de uma palavra, que o modelo lê e escreve. O uso e a cobrança costumam ser medidos em tokens.">tokens</span>. Os nomes do seletor mudam entre o Chat, o <span class="gterm" data-gl="work" data-def="Modo do ChatGPT em que você entrega uma tarefa maior e recebe o resultado pronto depois, sem acompanhar cada resposta.">Work</span> e o <span class="gterm" data-gl="codex" data-def="Agente de programação da OpenAI que trabalha numa pasta do seu computador, a partir do terminal. O curso o instala no módulo 3.">Codex</span>. Não existe uma lista única de níveis que valha para todos os produtos.</p> <p data-ex="coordenadora">Denise achava que trocar o nível era trocar de IA. Descobriu que, no mesmo modelo, dá para pedir uma resposta rápida ou uma análise mais longa.</p> <figure class="largo"> <div class="janela"> <div class="tela-top"><i></i><i></i><i></i><span>Seletor do chat</span></div> <div class="janela-body"> <div class="item botao"><span class="pin">1</span> Modelo: [o modelo escolhido]</div> <div class="item botao"><span class="pin">2</span> Esforço: [nível atual] · [nível acima]</div> </div> </div> <ol class="passos"> <li><span class="pin">1</span><span>Primeiro controle: qual mecanismo trabalha.</span></li> <li><span class="pin">2</span><span>Segundo controle: quanto ele analisa. Os nomes dos níveis variam de produto para produto.</span></li> </ol> </figure> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">2</span>Mais esforço não traz o arquivo que faltou</h2> <p>Aumentar o esforço não fornece um documento que ficou de fora. Se a resposta depende de um dado, o dado precisa estar no pedido.</p> <p>Primeiro complete as entradas. Depois avalie se o problema pede mais análise.</p> <p data-ex="professora">Lúcia queria saber por que a planilha de notas da secretaria discordava da dela. No esforço máximo, sem as planilhas, recebeu hipóteses gerais. No padrão, com as duas planilhas coladas, recebeu a linha exata da diferença.</p> <figure class="largo"> <div class="lado"> <div class="antes"><span class="rot">Esforço máximo, sem planilhas</span><p><b>Pedido:</b> "Por que as duas planilhas de notas não batem?"</p><p><b>Resultado:</b> uma lista de causas possíveis, sem apontar nenhuma.</p></div> <div class="depois"><span class="rot">Padrão, com as duas planilhas</span><p><b>Pedido:</b> o mesmo, com as duas planilhas coladas.</p><p><b>Resultado:</b> "[aluno] tem nota diferente na [avaliação] entre as duas versões."</p></div> <p class="saldo"><b>Saldo:</b> a entrada certa resolveu o que o controle no máximo não resolveu.</p> </div> </figure> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">3</span>Comece pelo padrão</h2> <p>Para a maioria das tarefas do dia a dia, o esforço padrão resolve. Reserve mais análise para o que envolve várias etapas ou muitos dados.</p> <p data-ex="coordenadora">Denise precisava reescrever um convite de cinco linhas para a reunião de pais. No padrão, a resposta veio em segundos e servia.</p> <figure class="largo"> <div class="tela"> <div class="tela-top"><i></i><i></i><i></i><span>Chat de IA · esforço padrão</span></div> <div class="tela-body"> <p class="msg eu"><span class="quem">Você</span>Reescreva este convite em tom cordial, em até cinco linhas. Mantenha a data e o horário exatamente como estão. [convite colado]</p> <p class="msg ia ok"><span class="quem">IA</span>Queridas famílias, convidamos vocês para [o evento do convite] no dia [data do convite], às [horário do convite]…</p> </div> <p class="tela-nota bom">Tarefa curta e bem definida: o padrão basta.</p> </div> </figure> <div class="quiz" data-answer="b"> <p class="qk">Teste-se</p> <p class="q">Primeira rodada: esforço padrão, uma planilha. Segunda rodada: esforço máximo, duas planilhas. A segunda saiu melhor. O que dá para concluir sobre o esforço?</p> <button class="opt" data-k="a" data-fb="Pode ter sido a segunda planilha. Com dois controles mudando, não dá para separar.">Que o esforço máximo ajudou</button> <button class="opt" data-k="b" data-fb="Mudaram o esforço e o material ao mesmo tempo. Para saber, repita mudando um só.">Nada, porque mudaram duas coisas</button> <button class="opt" data-k="c" data-fb="A primeira rodada nem teve o mesmo material; ela não prova nada sobre o padrão.">Que o esforço padrão não serve</button> <p class="qfb" aria-live="polite"></p> </div> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">4</span>Compare em condições iguais</h2> <p>Para saber se o esforço ajudou, repita o mesmo pedido, com o mesmo material, no mesmo modelo. Mude só o esforço.</p> <p>Depois registre: houve uma melhora que você consegue mostrar? Um fato a mais, um erro a menos, uma conta certa. "Ficou melhor" sem evidência não conta.</p> <p data-ex="professora">Lúcia pediu a mesma correção comentada duas vezes. No nível mais alto, apareceu um erro de unidade que o padrão tinha deixado passar. Ela anotou qual foi.</p> <figure class="largo"> <div class="janela"> <div class="tela-top"><i></i><i></i><i></i><span>Registro do teste de Lúcia</span></div> <div class="janela-body"> <div class="item doc"><span class="pin">1</span> Pedido: igual nas duas rodadas</div> <div class="item doc"><span class="pin">2</span> Material: a mesma resposta do aluno</div> <div class="item doc"><span class="pin">3</span> Esforço: padrão → mais análise</div> <div class="item doc"><span class="pin">4</span> Melhora demonstrável: apontou o erro de unidade (km em vez de m)</div> </div> </div> <ol class="passos"> <li><span class="pin">1</span><span>O pedido não muda.</span></li> <li><span class="pin">2</span><span>O material não muda.</span></li> <li><span class="pin">3</span><span>Só um controle muda.</span></li> <li><span class="pin">4</span><span>A melhora é algo que você aponta com o dedo.</span></li> </ol> </figure> <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Seu chat pode não mostrar um controle de esforço: depende do produto e do plano. Nesse caso, anote "sem controle de esforço" no registro e faça outra comparação de um controle só: troque apenas o modelo. É um teste diferente, mas o método é o mesmo. Sem nenhum dos dois controles? Compare dois chats que você já usa, com o mesmo pedido e o mesmo material.</p></div> </section> <section class="practice" data-mode="prompt"> <p class="pk">Pratique agora <span class="pcount">0/3</span></p> <h3 class="ph">Rode o mesmo pedido em dois níveis de esforço</h3> <p class="pgoal">Pronto quando o registro disser se houve melhora demonstrável, com a evidência. Cerca de 10 minutos, no chat que você já usa. Procure o controle de esforço perto da caixa de mensagem ou no seletor de modelo; às vezes ele aparece como uma opção de raciocínio ou de "pensar mais".</p> <p class="psafe">Use um material seu que não seja sigiloso, ou invente um curto. Se as duas respostas saírem iguais, isso também é um resultado: o padrão basta para essa tarefa.</p> <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">PEDIDO (igual nas duas rodadas)
 &lt;ex.: aponte os erros desta resposta de aluno e explique cada um em uma linha&gt;
 
 MATERIAL (igual nas duas rodadas)
@@ -143,46 +39,8 @@ REGISTRO
 Controle que mudei: &lt;esforço · modelo · chat&gt;
 Rodada 1 · &lt;ex.: esforço padrão&gt; · o que veio: &lt;…&gt;
 Rodada 2 · &lt;ex.: esforço acima&gt; · o que veio: &lt;…&gt;
-Melhora demonstrável? &lt;sim ou não&gt; · evidência: &lt;o fato a mais ou o erro a menos&gt;</pre></div>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Copie o molde e preencha o pedido e o material com um caso real desta semana.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Rode no esforço padrão. Abra uma conversa nova, para a primeira resposta não influenciar a segunda, suba o esforço e rode de novo o mesmo texto. Sem esse controle, troque só o modelo ou o chat, como no quadro "Se travou aqui".</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Preencha o registro: melhora demonstrável, sim ou não, e qual evidência.</span></label></li>
-  </ol>
-  <p class="pdone">Você acabou de testar um controle de cada vez e decidir com evidência.</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Dois controles</h3>
-    <ol>
-      <li><span><b>Modelo × esforço</b>são eixos diferentes; o nome dos níveis varia.</span></li>
-      <li><span><b>Entrada primeiro</b>nenhum esforço substitui o arquivo que faltou.</span></li>
-      <li><span><b>Um controle por vez</b>melhora só conta com evidência.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você já sabe testar se mais esforço vale a pena numa tarefa sua.</p>
-    <p class="na-action">Na próxima tarefa longa, rode primeiro no padrão. Só suba o esforço se conseguir dizer o que faltou na resposta.</p>
-    <p class="na-hook">Na próxima aula: "melhorou" precisa de uma régua. Você vai escrever três critérios antes de pedir e usar a régua para escolher entre duas respostas.</p>
-  </div>
-</div>
-<!--COMP-->
-<details class="complementar">
-  <summary>Material complementar · Modelo não é esforço de raciocínio<small>Texto completo do tópico no OSWork v2. Não conta no tempo da aula.</small></summary>
-  <section class="comp-sec"><h3>O que é</h3><p>O modelo é o mecanismo escolhido. O esforço de raciocínio é uma configuração desse mecanismo. Níveis mais altos podem gastar mais tempo e tokens, unidades de processamento de texto. Os nomes do seletor mudam entre Chat, Work e Codex; não existe uma lista única de Instant, Medium, High e Pro que represente todos os produtos.</p><h3>Por que aprender</h3><p>Pedir o máximo em toda tarefa pode aumentar consumo sem melhorar o resultado. Aumentar esforço também não fornece um documento que estava faltando. Primeiro complete as entradas, depois avalie se o problema pede mais análise.</p><h3>Conceitos-chave</h3><p>Modelo e esforço são eixos diferentes; comece pelo padrão; compare em condições iguais.</p><h4>Na prática</h4><p>Para reescrever um convite de cinco linhas, o padrão pode resolver. Para explicar por que duas planilhas discordam, fornecer as duas planilhas costuma importar mais que mover um controle.</p><h4>Sequência para experimentar</h4><ol><li>Prepare uma cópia de treino.</li><li>Repita um pedido no mesmo modelo, mudando somente o esforço. Registre se houve melhora que você consegue demonstrar.</li><li>Registre o resultado observado e a próxima correção.</li></ol></section>
-</details>
-<!--/COMP-->
-<nav class="lnav"><a href="#aula-2">← aula anterior</a><a class="next" href="#aula-4">próxima aula →</a></nav>
-<p class="aula-pe">Aula 3 · OSWork v6.2 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-3">
-[
+Melhora demonstrável? &lt;sim ou não&gt; · evidência: &lt;o fato a mais ou o erro a menos&gt;</pre></div> <ol class="psteps"> <li><label><input type="checkbox" data-ptask="1"> <span>Copie o molde e preencha o pedido e o material com um caso real desta semana.</span></label></li> <li><label><input type="checkbox" data-ptask="2"> <span>Rode no esforço padrão. Abra uma conversa nova, para a primeira resposta não influenciar a segunda, suba o esforço e rode de novo o mesmo texto. Sem esse controle, troque só o modelo ou o chat, como no quadro "Se travou aqui".</span></label></li> <li><label><input type="checkbox" data-ptask="3"> <span>Preencha o registro: melhora demonstrável, sim ou não, e qual evidência.</span></label></li> </ol> <p class="pdone">Você acabou de testar um controle de cada vez e decidir com evidência.</p> </section> <div class="fecho"> <div class="cola"> <p class="k">Cola da aula</p> <h3>Dois controles</h3> <ol> <li><span><b>Modelo × esforço</b>são eixos diferentes; o nome dos níveis varia.</span></li> <li><span><b>Entrada primeiro</b>nenhum esforço substitui o arquivo que faltou.</span></li> <li><span><b>Um controle por vez</b>melhora só conta com evidência.</span></li> </ol> </div> <div class="next-action"> <p class="nak">Seu próximo passo</p> <p class="na-win">Você já sabe testar se mais esforço vale a pena numa tarefa sua.</p> <p class="na-action">Na próxima tarefa longa, rode primeiro no padrão. Só suba o esforço se conseguir dizer o que faltou na resposta.</p> <p class="na-hook">Na próxima aula: "melhorou" precisa de uma régua. Você vai escrever três critérios antes de pedir e usar a régua para escolher entre duas respostas.</p> </div> </div> <details class="complementar"> <summary>Material complementar · Modelo não é esforço de raciocínio<small>Texto completo do tópico no OSWork v2. Não conta no tempo da aula.</small></summary> <section class="comp-sec"><h3>O que é</h3><p>O modelo é o mecanismo escolhido. O esforço de raciocínio é uma configuração desse mecanismo. Níveis mais altos podem gastar mais tempo e tokens, unidades de processamento de texto. Os nomes do seletor mudam entre Chat, Work e Codex; não existe uma lista única de Instant, Medium, High e Pro que represente todos os produtos.</p><h3>Por que aprender</h3><p>Pedir o máximo em toda tarefa pode aumentar consumo sem melhorar o resultado. Aumentar esforço também não fornece um documento que estava faltando. Primeiro complete as entradas, depois avalie se o problema pede mais análise.</p><h3>Conceitos-chave</h3><p>Modelo e esforço são eixos diferentes; comece pelo padrão; compare em condições iguais.</p><h4>Na prática</h4><p>Para reescrever um convite de cinco linhas, o padrão pode resolver. Para explicar por que duas planilhas discordam, fornecer as duas planilhas costuma importar mais que mover um controle.</p><h4>Sequência para experimentar</h4><ol><li>Prepare uma cópia de treino.</li><li>Repita um pedido no mesmo modelo, mudando somente o esforço. Registre se houve melhora que você consegue demonstrar.</li><li>Registre o resultado observado e a próxima correção.</li></ol></section> </details> <nav class="lnav"><a href="#aula-2">← aula anterior</a><a class="next" href="#aula-4">próxima aula →</a></nav> <p class="aula-pe">Aula 3 · OSWork v6.2 · ARCKHÉ AI</p> </div> <script type="application/json" id="cards-3"> [
   {"front":"Você subiu o esforço e a resposta ficou mais longa, mas sem nenhum fato novo. Isso conta como melhora?","back":"Não. Melhora é algo que você aponta: um fato a mais, um erro a menos, uma conta certa. Tamanho não é evidência."},
   {"front":"Qual a diferença entre trocar o modelo e trocar o esforço de raciocínio?","back":"Trocar o modelo muda o mecanismo. Trocar o esforço muda quanto o mesmo mecanismo analisa antes de responder."},
   {"front":"A IA errou porque você não colou a segunda planilha. O que você faz antes de mexer em qualquer controle?","back":"Completa a entrada: cola a planilha que faltou e roda de novo no padrão."}
-]
-</script>
-</section>
+] </script> </section> 
